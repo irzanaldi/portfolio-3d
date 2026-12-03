@@ -119,7 +119,7 @@ export const projects: Project[] = [
     techStack: ['Python', 'Docker', 'Flask'],
     status: 'code',
     platforms: ['web', 'cli'],
-    images: [],
+    images: ['/shots/devsecops-lab/1.png'],
     repoUrl: 'https://github.com/irzanaldi/devsecops-project',
   },
   {
