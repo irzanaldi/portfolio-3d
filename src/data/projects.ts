@@ -105,6 +105,24 @@ export const projects: Project[] = [
     repoUrl: 'https://github.com/irzanaldi/netra',
   },
   {
+    id: 'devsecops-lab',
+    title: 'DevSecOps Lab',
+    category: 'Security',
+    tagline: 'Hack a target, patch the source — the lab proves your fix before the next unlocks.',
+    description:
+      'A self-guiding offline security lab for learning defense by doing: exploit a deliberately vulnerable target, then switch to blue team and patch the source yourself — an exploit-test harness verifies the fix (red before green) before the next module unlocks. 28 beginner modules mapped to the OWASP Top 10 2025, each an isolated Docker target, driven from a gamified “Breach Board” web console with an in-browser attack console and code editor.',
+    highlights: [
+      'Red→blue loop: break a live target, patch its source, the engine verifies the fix via exploit-test',
+      '28 beginner modules across the OWASP Top 10 2025, each an isolated Docker target',
+      'Gamified web console — in-browser attack + code editor, XP, ranks and badges; zero-dependency Python engine',
+    ],
+    techStack: ['Python', 'Docker', 'Flask'],
+    status: 'code',
+    platforms: ['web', 'cli'],
+    images: [],
+    repoUrl: 'https://github.com/irzanaldi/devsecops-project',
+  },
+  {
     id: 'competitor-intel',
     title: 'Competitor Intel',
     category: 'Intelligence',
